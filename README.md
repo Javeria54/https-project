@@ -86,7 +86,7 @@ The response contained the following information:
 
 #### HTTP Wireshark Capture
 
-![HTTP Capture](screenshots/https-wireshark.png)
+![HTTP Capture](screenshots/http-wireshark.png)
 
 ### Conclusion
 
